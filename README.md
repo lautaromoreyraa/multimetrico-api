@@ -5,7 +5,7 @@ Backend for the **multimétrico**: the dashboard where every agent of a customer
 **Live demo:** [multimetrico.lautaromoreyra.dev](https://multimetrico.lautaromoreyra.dev) · Frontend: [multimetrico-frontend](https://github.com/lautaromoreyraa/multimetrico-frontend)
 
 ![Java](https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?logo=springboot&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-4.1-6DB33F?logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-9-4479A1?logo=mysql&logoColor=white)
 ![Apache POI](https://img.shields.io/badge/Excel_import-Apache_POI-D22128)
 ![Tests](https://img.shields.io/badge/tests-168_passing-brightgreen)
